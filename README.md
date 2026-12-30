@@ -389,29 +389,6 @@ reproducibility, and meaningful evaluation.
 
 ---
 
-<!-- ==================== GITHUB STATS ==================== -->
-
-## GitHub Overview
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=divyang1180&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=2563EB&rank_icon=github"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyang1180&layout=compact&hide_border=true&theme=transparent&title_color=2563EB"/>
-</p>
-
-### Contribution Streak
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=divyang1180&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB"/>
-</p>
-
-### Contribution Activity
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=divyang1180&bg_color=00000000&color=64748B&line=2563EB&point=60A5FA&area=true&hide_border=true"/>
-</p>
-
----
-
 <!-- ==================== COLLABORATION ==================== -->
 
 ## Research Collaboration
