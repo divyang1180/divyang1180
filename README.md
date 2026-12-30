@@ -431,9 +431,5 @@ AI initiatives.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=divyang1180&label=Profile%20Views&color=1E3A5F&style=flat-square"/>
-</p>
-
-<p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:2563EB&height=120&section=footer"/>
 </p>
