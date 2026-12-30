@@ -26,7 +26,7 @@ PhD Scholar | Project Associate | AI Researcher
   <a href="mailto:divyangparmar1180@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/divyang1180">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
@@ -394,20 +394,20 @@ reproducibility, and meaningful evaluation.
 ## GitHub Overview
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=2563EB&rank_icon=github"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent&title_color=2563EB"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=divyang1180&show_icons=true&hide_border=true&theme=transparent&title_color=2563EB&icon_color=2563EB&rank_icon=github"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyang1180&layout=compact&hide_border=true&theme=transparent&title_color=2563EB"/>
 </p>
 
 ### Contribution Streak
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=divyang1180&theme=transparent&hide_border=true&ring=2563EB&fire=2563EB&currStreakLabel=2563EB"/>
 </p>
 
 ### Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=00000000&color=64748B&line=2563EB&point=60A5FA&area=true&hide_border=true"/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=divyang1180&bg_color=00000000&color=64748B&line=2563EB&point=60A5FA&area=true&hide_border=true"/>
 </p>
 
 ---
@@ -454,7 +454,7 @@ AI initiatives.
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=1E3A5F&style=flat-square"/>
+  <img src="https://komarev.com/ghpvc/?username=divyang1180&label=Profile%20Views&color=1E3A5F&style=flat-square"/>
 </p>
 
 <p align="center">
